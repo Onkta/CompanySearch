@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" viewBox="0 0 406.4 492.69" width="406.4" height="492.69">
+  <path id="path2" d="M203.08,1.52h201.82v296.65c0,106.59-90.3,193-201.68,193S1.52,404.75,1.52,298.17V1.52h201.56Z" fill="#fff" stroke-width="0"/>
+  <path id="path1" d="M1.52,298.17c0,106.59,90.29,193,201.7,193,74.48,0,139.5-38.64,174.45-96.1L1.52,3.79v294.38Z" fill="#06c" stroke-width="0"/>
+  <path id="path0" d="M203.08,1.52h201.82v296.65c0,106.59-90.3,193-201.68,193S1.52,404.75,1.52,298.17V1.52h201.56Z" fill="none" stroke="#010202" stroke-width="3.05"/>
+  <rect id="path" x="188.2" y="-71.75" width="3.05" height="542.08" transform="translate(-85.17 187.28) rotate(-43.91)" fill="#010202" stroke-width="0"/>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 647" width="530" height="647">
+  <path d="M2,3v377c0,145.25,117.75,263,263,263s263-117.75,263-263V3H2Z" fill="#fff" stroke="#000" stroke-width="3.6"/>
+  <path d="M528,2H2v306h526V2Z" fill="#d32" stroke="#000" stroke-width="3.6"/>
+  <path d="M286,324V18h-42v306M244,39h-50v24.3h-16v-24.3h-62v42h45v18h-45v42h62v-24h16v24h24v17h-24v24h-16v-24h-62v42h45v18h-45v42h62v-24h16v24h50" fill="#fff" stroke="#000" stroke-width="3.6"/>
+  <g id="b">
+    <path id="a" d="M135,422c-18,31-11,62,14,76s36,1,35-22c16,17,5,43-11,47-12,3-31-1-44-8-36-20-48-72-24-111" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <path d="M266,343h-34c-4,0-6-4-6-7v-21c0-3,2-7,6-7h34M266,626c-37,0-67-17-81-46-11-22-7-42-1-58,11-29,51-23,55,1-15-10-33-11-36,11-4,36,22,57,63,57M265,343h-27c-9,0-21,7-17,21l15,51h29" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <path id="a-2" data-name="a" d="M134.76,422.43c18.85-30.51,49.49-38.97,73.64-23.52s17.87,31.28-2.88,41.25c22.55,6.09,40.29-15.89,36.26-31.89-3.02-12-15.51-26.87-27.82-35.03-34.63-22.31-86.16-8.35-109.23,31.22" fill="#d32" stroke="#000" stroke-miterlimit="4" stroke-width="3.6"/>
+    <path d="M266,334h-40c-12,0-11-17,0-17h40" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <circle cx="210" cy="483" r="18.2" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <circle cx="160" cy="543" r="18.2" fill="#d32" stroke="#000" stroke-width="3.6"/>
+  </g>
+  <g id="b-2" data-name="b">
+    <path id="a-3" data-name="a" d="M395,422c18,31,11,62-14,76s-36,1-35-22c-16,17-5,43,11,47,12,3,31-1,44-8,36-20,48-72,24-111" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <path d="M264,343h34c4,0,6-4,6-7v-21c0-3-2-7-6-7h-34M264,626c37,0,67-17,81-46,11-22,7-42,1-58-11-29-51-23-55,1,15-10,33-11,36,11,4,36-22,57-63,57M265,343h27c9,0,21,7,17,21l-15,51h-29" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <path id="a-4" data-name="a" d="M395.24,422.43c-18.85-30.51-49.49-38.97-73.64-23.52s-17.87,31.28,2.88,41.25c-22.55,6.09-40.29-15.89-36.26-31.89,3.02-12,15.51-26.87,27.82-35.03,34.63-22.31,86.16-8.35,109.23,31.22" fill="#d32" stroke="#000" stroke-miterlimit="4" stroke-width="3.6"/>
+    <path d="M264,334h40c12,0,11-17,0-17h-40" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <circle cx="320" cy="483" r="18.2" fill="#d32" stroke="#000" stroke-width="3.6"/>
+    <circle cx="370" cy="543" r="18.2" fill="#d32" stroke="#000" stroke-width="3.6"/>
+  </g>
+  <ellipse cx="265" cy="371" rx="21" ry="28" fill="#d32" stroke="#000" stroke-width="3.6"/>
+  <circle cx="265" cy="426" r="24.7" fill="#d32" stroke="#000" stroke-width="3.6"/>
+</svg>

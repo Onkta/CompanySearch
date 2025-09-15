@@ -1,0 +1,1 @@
+document.getElementById("NaveHomeLink").className = "nav-link text-warning";

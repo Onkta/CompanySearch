@@ -1,0 +1,1 @@
+document.getElementById("NavePricingLink").className = "nav-link text-warning";
